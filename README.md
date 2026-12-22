@@ -1,0 +1,43 @@
+# BikeNYC Offline Mirror
+
+Offline mirror of **[Ride a bike through New York (`bikenyc.netlify.app`)](https://bikenyc.netlify.app/)**.
+
+> **Original site:** [https://bikenyc.netlify.app/](https://bikenyc.netlify.app/)
+> All credit for the game goes to its original author and the open map/asset contributors listed in `files/credits__index-*.html` and `files/notices-*.txt`.
+
+## Screenshots
+
+| Street level (Flatiron) | Aerial Manhattan |
+| :---: | :---: |
+| ![Riding past the Flatiron Building](screenshots/street-flatiron.jpg) | ![Aerial view of Manhattan](screenshots/aerial-manhattan.jpg) |
+
+*Offline boot verification (headless Chrome):*
+
+![Offline mirror loading aerial Manhattan map](screenshots/offline-loading.png)
+
+## Run Offline
+
+Serve the repository root over HTTP (ES modules and Web Workers will not run from `file://`):
+
+```bash
+python3 -m http.server 8000
+```
+
+Then open [http://localhost:8000](http://localhost:8000).
+
+## Contents
+
+- `index.html` — entry point with inline `globalThis.__fwFiles` manifest (802 logical asset entries)
+- `code/` — 264 ES-module JavaScript chunks and 24 Web Workers
+- `files/` — `.crate` bundles, `.bin` world/model chunks, AVIF textures, audio, manifests, and attribution notices
+- `screenshots/` — street view, aerial cover, and offline boot capture
+
+## Open Data Credits (from `files/world__manifest-*.json`)
+
+- **OpenStreetMap** (`ODbL-1.0`) — © OpenStreetMap contributors
+- **Overture Maps Foundation** (`ODbL-1.0; CDLA-Permissive-2.0`)
+- **NYC Open Data** — planimetric kerbs, elevation points, tax lots (PLUTO), street tree census, ramp survey, landmark designations
+- **USDA NAIP** — roof colours from aerial imagery (public domain)
+- **USGS** — elevation data (public domain)
+- **MTA** — subway entrance positions (not affiliated with or endorsed by the MTA)
+- **Lyft Bikes and Scooters, LLC** — bike share station data (not affiliated with or endorsed by the provider)
