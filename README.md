@@ -3,6 +3,7 @@
 Offline mirror of **[Ride a bike through New York (`bikenyc.netlify.app`)](https://bikenyc.netlify.app/)**.
 
 > **Original site:** [https://bikenyc.netlify.app/](https://bikenyc.netlify.app/)
+> Offline mirror by [markldn](https://github.com/markldn/bikenyc-offline). Hosted at <https://bikenyc.giamat13.com>.
 > All credit for the game goes to its original author and the open map/asset contributors listed in `files/credits__index-*.html` and `files/notices-*.txt`.
 
 ## Screenshots

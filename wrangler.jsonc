@@ -1,0 +1,6 @@
+{
+  "name": "bikenyc-offline",
+  "compatibility_date": "2026-12-23",
+  "assets": { "directory": "./" },
+  "routes": [{ "pattern": "bikenyc.giamat13.com", "custom_domain": true }]
+}

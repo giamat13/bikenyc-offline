@@ -1,6 +1,21 @@
 <!doctype html>
 <html lang="en" style="background:#84949e">
 <head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-THDZKQPNM9"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-THDZKQPNM9');
+// Capture phase, so the game cannot swallow the click before it is counted.
+addEventListener('click', function (e) {
+  var t = e.target.closest && e.target.closest('a,button,input,select,label,summary,[role=button],canvas');
+  if (!t) return;
+  var name = t.getAttribute('aria-label') || t.title || (t.tagName === 'CANVAS' ? 'map' : t.textContent.trim()) || t.id || t.className;
+  gtag('event', 'ui_click', { click_label: String(name).replace(/\s+/g, ' ').slice(0, 100), click_element: t.tagName.toLowerCase() });
+}, true);
+</script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
 <meta name="color-scheme" content="dark">
@@ -15,9 +30,9 @@
 <meta property="og:type" content="website">
 <meta property="og:title" content="Ride a bike through New York">
 <meta property="og:description" content="Fly over Manhattan, land on a bike and ride anywhere, right in your browser.">
-<meta property="og:url" content="https://bikenyc.netlify.app/">
+<meta property="og:url" content="https://bikenyc.giamat13.com/">
 <link rel="canonical" href="https://bikenyc.netlify.app/">
-<meta property="og:image" content="https://bikenyc.netlify.app/files/ui__share-6bcde4f5d9.jpg">
+<meta property="og:image" content="https://bikenyc.giamat13.com/files/ui__share-6bcde4f5d9.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Over the handlebars of a bike on Fifth Avenue, toward the Flatiron Building">
@@ -452,5 +467,8 @@ void main() { vec2 p = gl_PointCoord * 2. - 1.; float k = o * smoothstep(1., .2,
 <link rel="modulepreload" href="./code/world-pack-worker-CUxpIGwu.js">
 <link rel="modulepreload" href="./code/places-B-9raX-0.js">
 <script type="module" src="./code/main-CGLIIyFK.js"></script>
+<div style="position:fixed;left:6px;bottom:2px;z-index:20;font:11px/1.4 system-ui,sans-serif;color:#fff;text-shadow:0 0 3px #000;opacity:.8">
+<a href="https://bikenyc.netlify.app/" target="_blank" rel="noopener" style="color:inherit">Original game</a> · Offline mirror by <a href="https://github.com/markldn/bikenyc-offline" target="_blank" rel="noopener" style="color:inherit">markldn</a>
+</div>
 </body>
 </html>
