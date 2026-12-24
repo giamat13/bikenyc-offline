@@ -77,8 +77,17 @@ body { user-select: none; -webkit-user-select: none; }
 #cover p { visibility: hidden; animation: late 1s 45s forwards; }
 @keyframes late { to { visibility: visible; } }
 /* Says that it is coming, from the first moment until the player is on the bike: src/core/cover.ts takes it away. */
-#loading { position: fixed; left: 50%; top: 50%; z-index: 11; transform: translate(-50%, -50%); padding: .55em 1.1em; border-radius: .7em; background: #0d0f12b8; color: #f2efe8; font: 500 clamp(26px, 5.2vmin, 48px)/1.2 Figtree, system-ui, sans-serif; white-space: nowrap; pointer-events: none; transition: opacity .3s linear; }
-#loading::after { content: "loading..."; }
+@property --p { syntax: "<number>"; inherits: true; initial-value: 0; }
+#loading { position: fixed; left: 50%; top: 50%; z-index: 11; transform: translate(-50%, -50%); box-sizing: border-box; width: min(360px, 82vw); padding: 14px 22px 16px; border-radius: 18px; background: #0d0f12d9; box-shadow: 0 12px 40px #0006; color: #f2efe8; font: 600 22px/1.2 Figtree, system-ui, sans-serif; text-align: center; pointer-events: none; transition: --p .7s ease-out, opacity .3s linear; counter-reset: pct calc(var(--p) * 100); }
+#loading::after { content: "loading " counter(pct) "%"; font-variant-numeric: tabular-nums; }
+#loading .road { position: relative; height: 64px; margin-bottom: 12px; border-bottom: 6px solid #ffffff26; }
+/* the lit part of the road, as far as the loading is */
+#loading .road::after { content: ""; position: absolute; left: 0; bottom: -6px; height: 6px; width: calc(var(--p) * 100%); background: linear-gradient(90deg, #ff8a3d, #ffd23f); box-shadow: 0 0 12px #ffb13d; }
+#loading svg { position: absolute; bottom: 0; left: calc(var(--p) * (100% - 76px)); width: 76px; height: 54px; fill: none; stroke: #ffd23f; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; animation: bump .45s ease-in-out infinite alternate; }
+#loading .wheel { stroke: #f2efe8; stroke-dasharray: 9 5; animation: roll .35s linear infinite; }
+@keyframes roll { to { stroke-dashoffset: -14; } }
+@keyframes bump { to { transform: translateY(-2px); } }
+@media (prefers-reduced-motion: reduce) { #loading svg, #loading .wheel { animation: none; } }
 #loading.gone, #cover:has(> span:not(:empty)) ~ #loading, #cover:has(> button) ~ #loading { opacity: 0; }
 #cover.gone { opacity: 0; pointer-events: none; }
 </style>
@@ -93,7 +102,7 @@ body { user-select: none; -webkit-user-select: none; }
 <span></span>
 <p>Nothing moving? The city needs a browser from the last two or three years.</p>
 </div>
-<div id="loading" aria-hidden="true"></div>
+<div id="loading" aria-hidden="true"><div class="road" aria-hidden="true"><svg viewBox="0 0 76 54"><circle class="wheel" cx="16" cy="38" r="13"/><circle class="wheel" cx="60" cy="38" r="13"/><path d="M16 38 28 20H50L38 38H16M38 38 25 15H20M60 38 47 12H54"/></svg></div></div>
 <script>
 // The game's script, or a part of it, did not come: said here, as nothing of it can.
 addEventListener('error', function (e) {
