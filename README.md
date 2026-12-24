@@ -49,4 +49,4 @@ Then open [http://localhost:8000](http://localhost:8000).
 
 ## Cabin models
 
-[Car interior](https://sketchfab.com/3d-models/c5f830a811af4917972de8fa47949de9) by Gerhald and [City Bus - rigged](https://sketchfab.com/3d-models/36646fcf41da498ca24a02f4b6fb1d95) by grox777 (windows removed), both CC BY 4.0. `files/cabin-car.glb`, `files/cabin-bus.glb`
+[Car interior](https://sketchfab.com/3d-models/c5f830a811af4917972de8fa47949de9) by Gerhald and [City Bus - rigged](https://sketchfab.com/3d-models/36646fcf41da498ca24a02f4b6fb1d95) by grox777 (windows removed; car sun visors removed and windscreen raised), both CC BY 4.0. `files/cabin-car-v2.glb`, `files/cabin-bus-v2.glb`
