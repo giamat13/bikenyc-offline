@@ -45,4 +45,4 @@ Then open [http://localhost:8000](http://localhost:8000).
 
 ## Motorcycle model
 
-[Harley-Davidson Seventy-Two HD FXT 2015](https://sketchfab.com/3d-models/harley-davidson-seventy-two-hd-fxt-2015-15e67a3076494bb99ba7504c9913ceb5) by Alex.Ka., [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). `files/moto-seventy-two-straight.glb`
+[Harley-Davidson Seventy-Two HD FXT 2015](https://sketchfab.com/3d-models/harley-davidson-seventy-two-hd-fxt-2015-15e67a3076494bb99ba7504c9913ceb5) by Alex.Ka., [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). `files/moto-seventy-two-v2.glb`
