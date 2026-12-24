@@ -46,3 +46,7 @@ Then open [http://localhost:8000](http://localhost:8000).
 ## Motorcycle model
 
 [Harley-Davidson Seventy-Two HD FXT 2015](https://sketchfab.com/3d-models/harley-davidson-seventy-two-hd-fxt-2015-15e67a3076494bb99ba7504c9913ceb5) by Alex.Ka., [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). `files/moto-seventy-two-v2.glb`
+
+## Cabin models
+
+[Car interior](https://sketchfab.com/3d-models/c5f830a811af4917972de8fa47949de9) by Gerhald and [City Bus - rigged](https://sketchfab.com/3d-models/36646fcf41da498ca24a02f4b6fb1d95) by grox777 (windows removed), both CC BY 4.0. `files/cabin-car.glb`, `files/cabin-bus.glb`
