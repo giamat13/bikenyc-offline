@@ -3,6 +3,5 @@
 .gitignore
 .assetsignore
 wrangler.jsonc
-wrangler.test.jsonc
 README.md
 screenshots
