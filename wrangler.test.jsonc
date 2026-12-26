@@ -3,7 +3,5 @@
   "name": "bikenyc-offline-test",
   "compatibility_date": "2026-12-23",
   "assets": { "directory": "./" },
-  // a second address, for networks that do not know the first one yet
-  "workers_dev": true,
   "routes": [{ "pattern": "test.bikenyc.giamat13.com", "custom_domain": true }]
 }
