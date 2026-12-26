@@ -43,6 +43,10 @@ Then open [http://localhost:8000](http://localhost:8000).
 - **MTA** — subway entrance positions (not affiliated with or endorsed by the MTA)
 - **Lyft Bikes and Scooters, LLC** — bike share station data (not affiliated with or endorsed by the provider)
 
+## Drone
+
+The fifth vehicle (`O`, or Settings > Vehicle) is a drone you fly. `W`/`S` and `A`/`D` move it, the mouse turns it, `Space` climbs, `C` descends, `Shift` goes faster and `V` switches between its camera and the view from behind. On a phone, Up and Down buttons appear while it is in use. It stops at walls, lands on streets and roofs, and climbs to 400 m. The model and its sound are made in code, so there is no file to download.
+
 ## Motorcycle model
 
 [Harley-Davidson Seventy-Two HD FXT 2015](https://sketchfab.com/3d-models/harley-davidson-seventy-two-hd-fxt-2015-15e67a3076494bb99ba7504c9913ceb5) by Alex.Ka., [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). `files/moto-seventy-two-v2.glb`
